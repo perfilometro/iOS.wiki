@@ -2,10 +2,6 @@
 
 ----
 
-[Glossário](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Glossario)
-
-----
-
 **_Sprints_**
 
 ----
